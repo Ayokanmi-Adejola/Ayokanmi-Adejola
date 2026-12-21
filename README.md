@@ -1,4 +1,4 @@
-*<h1 align="center"><img src="hullo.gif" width=51>Hi, I'm Ayokanmi Adejola</h1>*
+*<h1 align="center">Hi, I'm Ayokanmi Adejola</h1>*
 
 🔭 I'm currently sharpening my coding and problem solving skills through consistent practice and tackling of real world challenges
   
